@@ -1,0 +1,6 @@
+{
+  "appId": "ua.antishtraf.app",
+  "appName": "Анти-Штраф",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
